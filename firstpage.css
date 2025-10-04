@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+body {
+    background-color: #CC92E5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    text-align: center;
+    padding: 20px;
+    margin-top: -50px;
+}
+
+.game-title {
+    font-size: 128px;
+    color: #3C2A4D;
+    font-weight: 400;
+    letter-spacing: 2px;
+    font-family: 'Fredoka One';
+}
+
+.category-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.category-btn {
+    border: none;
+    border-radius: 12px;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 6px #3C2A4D;
+    text-decoration: none;
+}
+
+.category-btn:hover {
+    transform: translateY(-2px);
+}
+
+.icon {
+    margin-right: 10px;
+    font-size: 2.2em;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.label {
+    font-size: 64px;
+    align-items: center;
+}
+
+.science {
+    background-color: #6DCF9A;
+    color: #3C2A4D;
+    font-family: 'Fredoka One';
+    font-weight: 400;
+}
+
+.science .icon {
+    color: #3C2A4D;
+}
+
+.math {
+    background-color: #79BBE7;
+    color: #3C2A4D;
+    font-family: 'Fredoka One';
+    font-weight: 400;
+}
+
+.math .icon {
+    color: #FFFFFF;
+}
+
+.language {
+    background-color: #FFC4CE;
+    color: #3C2A4D;
+    font-family: 'Fredoka One';
+    font-weight: 400;
+}
+
+.language .icon {
+    color: #6C5256;
+}
+
+.math .icon {
+    color: #BDDBF0;
+}
+
+.science .icon {
+    color: #B3E8C9;
+}
+
+.mascot {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+
+    width: 150px;
+    height: auto;
+
+    z-index: 1000;
+}
+
+.mascot {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 150px;
+    height: auto;
+    z-index: 1000;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+
+        transform: translateY(0);
+    }
+
+    50% {
+
+        transform: translateY(-10px);
+    }
+
+    100% {
+
+        transform: translateY(0);
+    }
+}
